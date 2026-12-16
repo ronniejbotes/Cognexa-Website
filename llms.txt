@@ -38,6 +38,7 @@ Cognexa is based in Centurion, Gauteng. Core offerings include AI receptionists,
 - [How to Follow Up on a Quote Without Chasing It](https://cognexa.co.za/follow-up-on-a-quote.html): How to follow up on a quote that's gone quiet: what to ask, which channel to use, the WhatsApp and POPIA rules, when to stop, and how to automate it.
 - [What Should an AI Agent Do Without Human Approval?](https://cognexa.co.za/ai-agent-human-approval.html): Where to draw the line for an AI agent: what it can do alone, what it should draft for a person to approve, and what it hands straight to your team.
 - [Business Phone Over the December Shutdown](https://cognexa.co.za/business-calls-december-shutdown.html): Closing for December? Decide what callers hear, which calls reach someone on leave and where the rest go, then set your Google hours and test the forward.
+- [Automate Google Review Requests Within the Rules](https://cognexa.co.za/automate-google-review-requests.html): How to automate Google review requests: when to send, what to say, WhatsApp template rules, and Google's rules on incentives and asking only happy customers.
 
 ## Contact
 
